@@ -8,10 +8,6 @@ Repositório da matéria de **Lógica de Programação** do Curso Técnico em De
 
 ## Conteúdo
 
-| Pasta | Descrição | Repositório original |
-| --- | --- | --- |
-| [LogicaPortugol-Atividades](LogicaPortugol-Atividades) | Atividades de Portugol (par ou ímpar, IMC, tabuada, validação de senha e outras) | este repositório |
-| [Aula-Logica-01](Aula-Logica-01) | Exercícios da primeira aula de lógica | `AulaLogica` |
-| [Aula-Logica-02](Aula-Logica-02) | Exercícios da segunda aula de lógica | `AulaLogica2` |
-
-O histórico de commits dos repositórios originais foi preservado na migração.
+- [LogicaPortugol-Atividades](LogicaPortugol-Atividades): atividades de Portugol (par ou ímpar, IMC, tabuada, validação de senha e outras)
+- [Aula-Logica-01](Aula-Logica-01): exercícios da primeira aula de lógica
+- [Aula-Logica-02](Aula-Logica-02): exercícios da segunda aula de lógica
